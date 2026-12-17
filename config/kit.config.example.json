@@ -1,0 +1,27 @@
+{
+  "_comment": "复制为 kit.config.json；本文件不含密码。密码/账号放 secrets.json。",
+  "stock_ip": "192.168.31.1",
+  "openwrt_ip": "192.168.1.1",
+  "stock_version": "1.0.18",
+  "openwrt_version": "24.10.8",
+  "openwrt_root_password": "change-me",
+  "hostname": "OpenWrt",
+  "wan": {
+    "proto": "pppoe",
+    "mtu": 1480,
+    "macaddr": "aa:bb:cc:dd:ee:01"
+  },
+  "wifi": {
+    "ssid": "HomeWiFi",
+    "key": "change-me",
+    "country": "CN",
+    "radio0": { "band": "5g", "channel": 149, "htmode": "HE80" },
+    "radio1": { "band": "2g", "channel": 11, "htmode": "HE20" }
+  },
+  "timeouts": {
+    "probe_s": 20,
+    "reboot_wait_s": 180,
+    "sysupgrade_wait_s": 300,
+    "wan_wait_s": 120
+  }
+}
